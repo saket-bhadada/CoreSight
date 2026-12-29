@@ -99,5 +99,5 @@ namespace astra
         std::vector<PendingCall> pending_calls_;
         size_t edge_count_ = 0;
     };
-
+    std::string_view escape_json(std::string_view input);
 }
